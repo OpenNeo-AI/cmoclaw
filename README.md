@@ -12,7 +12,7 @@
 cmoclaw/
 ├── 1-hard-skills/          # 硬技能 - 让OpenClaw更好用
 ├── 2-soft-skills/         # 复制软技能 - 第三方CMO相关技能
-└── 3-original-skills/    # 原创软技能 - CMO Club原创开发
+└── 3-original-skills/    # 原创软技能 - OpenNeo AI原创开发
 ```
 
 ---
@@ -91,8 +91,8 @@ cmoclaw/
 
 ### 原创软技能（3-original-skills）
 
-- **开发者**：CMO Club
-- **版权**：© CMO Club 版权所有
+- **开发者**：OpenNeo AI
+- **版权**：© OpenNeo AI 版权所有
 - **声明**：未经授权，禁止商用或二次开发
 
 ---
