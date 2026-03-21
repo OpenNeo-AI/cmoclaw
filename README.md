@@ -93,6 +93,7 @@ SEO审计·AI SEO·GEO优化·文案撰写·文案编辑·内容策略·社交�
 | ogilvy-marketing-expert | 奥美营销专家（360度品牌管家/蝴蝶模型/大创意） |
 | new-media-marketing-expert | 新媒体营销专家（小红书/抖音/快手/B站） |
 | user-research | 用户调研·Persona对话模拟器（10大消费者画像） |
+| vibe-mkt-dynamics | vibe marketing一周动态海报生成器（DeepSeek链接→科技风9:16海报） |
 
 ---
 
