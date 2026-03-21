@@ -1,0 +1,12 @@
+{
+  "name": "claude-skills-comprehensive",
+  "version": "1.0.0",
+  "description": "Alireza Rezvani全面营销技能库（7大Pod + 32个CLI工具），MIT协议",
+  "source": "github",
+  "sourceUrl": "https://github.com/alirezarezvani/claude-skills",
+  "license": "MIT",
+  "stars": 5200,
+  "author": "Alireza Rezvani",
+  "ownerId": "cmoclaw",
+  "publishedAt": 1742563200000
+}

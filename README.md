@@ -1,6 +1,6 @@
 # cmoclaw
 
-> 为CMO群体打造的OpenClaw技能仓库
+> 为CMO群体打造的OpenClaw技能仓库 | OpenNeo AI 出品
 
 本仓库收集整理了适合CMO（首席营销官）群体使用的OpenClaw技能，涵盖营销自动化、内容创作、数据分析等多个维度。
 
@@ -11,15 +11,13 @@
 ```
 cmoclaw/
 ├── 1-hard-skills/          # 硬技能 - 让OpenClaw更好用
-├── 2-soft-skills/         # 复制软技能 - 第三方CMO相关技能
-└── 3-original-skills/    # 原创软技能 - OpenNeo AI原创开发
+├── 2-soft-skills/         # 第三方Skills（版权归档）
+└── 3-original-skills/    # 原创Skills（OpenNeo AI开发）
 ```
 
 ---
 
-## 📂 目录说明
-
-### 1️⃣ 1-hard-skills（硬技能）
+## 1️⃣ 1-hard-skills（硬技能）
 
 让OpenClaw平台本身更好用的技能，不直接面向CMO业务，但能提升使用体验。
 
@@ -45,52 +43,72 @@ cmoclaw/
 
 ---
 
-### 2️⃣ 2-soft-skills（复制软技能）
+## 2️⃣ 2-soft-skills（第三方Skills — 版权归档）
 
-来自社区第三方开发者制作的CMO相关技能，本仓库仅做备份存档，方便下载使用。
+来自社区第三方开发者制作的CMO相关技能，本仓库做备份存档，遵循各技能原有开源协议。
+
+### 大型技能库（3个）
+
+| 库名称 | 原作者 | 技能数 | 协议 | 星标 |
+|--------|--------|--------|------|------|
+| marketingskills-core | Corey Haines | 33个 | MIT | ⭐14,700 |
+| claude-skills-comprehensive | Alireza Rezvani | 7大Pod+32CLI | MIT | ⭐5,200 |
+| classic-marketing-methods | wondela | 42个 | MIT | — |
+
+#### marketingskills-core 包含
+SEO审计·AI SEO·GEO优化·文案撰写·文案编辑·内容策略·社交内容·邮件序列·冷邮件·Drip邮件·A/B测试·落地页CRO·注册CRO·表单CRO·弹窗CRO·Lead Magnet·付费广告·广告创意·竞品对比页·定价策略·上市策略·PMM上下文·营销创意·消费者心理·RevOps·免费工具策略·销售赋能·推荐裂变·用户激活·付费墙升级
+
+#### claude-skills-comprehensive 包含
+内容×8·SEO×5·CRO×6·渠道×6·增长×4·情报×4·销售×2
+
+#### classic-marketing-methods 包含
+蓝海战略·跨越鸿沟·情价比崛起·Obviously Awesome·StoryBrand·Cialdini影响力·影响力心理学·$100M Offers·精益创业·Jobs-to-be-Done·病毒传播·设计冲刺
+
+### 独立技能（9个）
 
 | 技能名称 | 功能描述 |
 |---------|---------|
-| cmo | CMO相关配置 |
+| brand | 品牌定位与架构·品牌声音·危机公关 |
+| content | 内容策略·内容支柱·内容日历 |
+| demand | 需求生成·全漏斗框架·MQL→SQL |
+| operations | 营销运营·MarTech栈·CRM |
 | cmo-openclaw-setup | CMO专属OpenClaw配置 |
 | cmo-weekly | CMO周五周刊 |
 | daily-hot-push | 热点每日推送 |
+| larry | TikTok自动化营销 |
 | marketing | 社交媒体自动化 |
 | marketing-skills | 23个营销模块 |
+| rss-ai-reader | RSS AI阅读器 |
 | stock-analysis | 股票分析 |
 | tushare-finance | 金融数据获取 |
-| larry | TikTok自动化营销 |
-| rss-ai-reader | RSS AI阅读器 |
 
 ---
 
-### 3️⃣ 3-original-skills（原创软技能）
+## 3️⃣ 3-original-skills（原创Skills — OpenNeo AI开发）
 
-**CMO Club 原创开发**的CMO专属技能，知识产权归CMO Club所有。
+**© OpenNeo AI 版权所有。未经授权，禁止商用或二次开发。**
 
 | 技能名称 | 功能描述 |
 |---------|---------|
-| ogilvy-marketing-expert | 奥美营销专家 |
-| new-media-marketing-expert | 新媒体营销专家 |
+| ogilvy-marketing-expert | 奥美营销专家（360度品牌管家/蝴蝶模型/大创意） |
+| new-media-marketing-expert | 新媒体营销专家（小红书/抖音/快手/B站） |
+| user-research | 用户调研·Persona对话模拟器（10大消费者画像） |
 
 ---
 
 ## 🔐 知识产权声明
 
 ### 硬技能（1-hard-skills）
-
 - **来源**：社区开源项目
 - **版权**：归各技能原作者所有
 - **声明**：本仓库仅作为备份存档，遵循各技能原有的开源协议
 
-### 复制软技能（2-soft-skills）
-
-- **来源**：第三方开发者
-- **版权**：归各技能原作者所有
+### 第三方Skills（2-soft-skills）
+- **来源**：第三方开发者，详见各目录SKILL.md
+- **版权**：归各技能原作者所有，遵循其开源协议（MIT等）
 - **声明**：本仓库仅做备份存档，方便CMO Club成员下载使用，不改变原有版权归属
 
-### 原创软技能（3-original-skills）
-
+### 原创Skills（3-original-skills）
 - **开发者**：OpenNeo AI
 - **版权**：© OpenNeo AI 版权所有
 - **声明**：未经授权，禁止商用或二次开发
@@ -102,47 +120,31 @@ cmoclaw/
 ### 安装单个技能
 
 ```bash
-# 方式1: 使用skillhub（推荐）
-skillhub install <技能名称>
-
-# 方式2: 手动复制
+# 复制技能目录到 OpenClaw skills 目录
 cp -r <技能目录> ~/.openclaw/skills/
 ```
 
-### 原创技能介绍
+### 查看所有可用技能
 
-#### 奥美营销专家
-
-精通奥美经典模型：
-- 360度品牌管家
-- Ogilvy-Butterfly蝴蝶模型
-- What's the Big Idea?
-- Fusion策略性思考
-- 品牌营销工具包
-
-#### 新媒体营销专家
-
-覆盖2026年最新平台经验：
-- 小红书、抖音、快手、视频号
-- 微博、B站、知乎
-- 人性洞察 × 平台算法 × 数据驱动
+```bash
+openclaw skills check
+```
 
 ---
 
 ## 📞 联系我们
 
-- **CMO Club**：CMO群体的学习和交流平台
-- **微信公众号**：CMO Club、CMO训练营
+- **OpenNeo AI**
+- **GitHub**：github.com/OpenNeo-AI/cmoclaw/
+- **公众号**：江哥的vibeMKT
 
 ---
 
 ## 📝 更新日志
 
+- **2026-03-21**：新增 marketingskills-core（Corey Haines，33技能）、claude-skills（Alireza Rezvani，7大Pod）、classic-marketing-methods（wondela，42方法论）；新增 brand/content/demand/operations 四个独立技能；新增 user-research 原创技能
 - **2026-03-16**：初始化仓库，创建三大分类
-  - 新增硬技能17个
-  - 新增复制软技能10个
-  - 新增原创技能2个（奥美营销专家、新媒体营销专家）
 
 ---
 
-*本仓库仅供CMO Club成员内部学习交流使用*
+*本仓库供CMO Club成员及OpenNeo AI用户学习交流使用*

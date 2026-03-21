@@ -1,0 +1,12 @@
+{
+  "name": "marketingskills-core",
+  "version": "1.0.0",
+  "description": "Corey Haines CMO核心营销技能库（33个技能），MIT协议",
+  "source": "github",
+  "sourceUrl": "https://github.com/coreyhaines31/marketingskills",
+  "license": "MIT",
+  "stars": 14700,
+  "author": "Corey Haines",
+  "ownerId": "cmoclaw",
+  "publishedAt": 1742563200000
+}
